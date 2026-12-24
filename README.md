@@ -4,7 +4,9 @@
 ![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/lkricardo/botarena/rank.svg)
 ![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/lkricardo/botarena/reward.svg)
 
-Bounty: https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
+Bounty: [Build BotArena on make.fun](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+
+https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
 
 A complete, playable browser app where autonomous bot strategies compete in
 replayable sealed-bid delivery duels. Static files only, no network requests,
